@@ -14,6 +14,13 @@
     * `SearchbarContainer` and `Searchbar`
       * State: `songs`, `artists`, `albums`
 ***
+
+###MusicPlayer
+* `MusicPlayer`
+  * Components
+    * `MusicPlayerContainer` and `MusicPlayer`
+      * State: `playlist`
+
 ### Session
 * `SessionFormContainer` and `SessionForm`
   * Route: `/#/login` and `/#/signup`
