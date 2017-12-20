@@ -1,5 +1,5 @@
 ### Functional Component Hierarchy
-**
+***
 * `App`
   * `Navbar`
     * `SearchBar`
