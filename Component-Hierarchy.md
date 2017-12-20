@@ -1,9 +1,17 @@
 ### Functional Component Hierarchy
-***
 * `App`
   * `Navbar`
     * `SearchBar`
-  * `Player`
+  * `MusicPlayer`
   * `Main`
 
-### Nabar
+***
+### Navbar
+* `Navbar`
+  *  Components
+    * `SessionControlsContainer` and `SessionControls`
+      * State: `session`
+    * `SearchbarContainer` and `Searchbar`
+      * State: `songs`, `artists`, `albums`
+***
+### 
