@@ -14,4 +14,7 @@
     * `SearchbarContainer` and `Searchbar`
       * State: `songs`, `artists`, `albums`
 ***
-### 
+### Session
+* `SessionFormContainer` and `SessionForm`
+  * Route: `/#/login` and `/#/signup`
+  * State: `errors.login`
