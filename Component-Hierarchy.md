@@ -21,7 +21,7 @@
     * `MusicPlayerContainer` and `MusicPlayer`
       * State: `playlist`
 ***
-##Main
+## Main
 ### Session
 * `SessionFormContainer` and `SessionForm`
   * Route: `/#/login` and `/#/signup`
