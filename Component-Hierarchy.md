@@ -20,7 +20,8 @@
   * Components
     * `MusicPlayerContainer` and `MusicPlayer`
       * State: `playlist`
-
+***
+##Main
 ### Session
 * `SessionFormContainer` and `SessionForm`
   * Route: `/#/login` and `/#/signup`
