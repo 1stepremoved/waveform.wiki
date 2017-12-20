@@ -15,7 +15,7 @@
       * State: `songs`, `artists`, `albums`
 ***
 
-###MusicPlayer
+### MusicPlayer
 * `MusicPlayer`
   * Components
     * `MusicPlayerContainer` and `MusicPlayer`
