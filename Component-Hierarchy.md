@@ -1,7 +1,7 @@
 Functional Component Hierarchy
 ***
-* App
+*` App`
   * Navbar
-    * SearchBar
+    * `SearchBar`
   * Player
   * Main
