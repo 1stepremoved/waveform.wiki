@@ -31,7 +31,7 @@
         userId: 1,
         songId: 404,
         body: "Tge gretest",
-        postDate: "Just now",
+        postDate: Thu Dec 21 2017 13:41:23 GMT-0500 (EST),
         trackTime: 200043
       },
       199: {
@@ -39,7 +39,7 @@
         userId: 2,
         songId: 404,
         body: "too slow",
-        postDate: "8:40 AM",
+        postDate: Thu Dec 21 2017 8:23:17 GMT-0500 (EST),
         trackTime: 1532
       },
       50: {
@@ -47,7 +47,7 @@
         userId: 3,
         songId: 404,
         body: "I couldn't hear anything",
-        postDate: "1 year ago,
+        postDate: Fri Mar 2016 20:01:02 GMT-0500 (EST),
         trackTime: 180489
       },
     },
@@ -57,7 +57,7 @@
         commentId: 199,
         userId: 1,
         body: "you simply don't know what you are talking about",
-        postDate: "Just now"
+        postDate: Thu Dec 21 2017 14:01:57 GMT-0500 (EST)
       }
     },
     users: {
