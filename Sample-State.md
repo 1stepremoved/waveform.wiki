@@ -7,19 +7,22 @@
         title: "Beauty in sound",
         userId: 1,
         description: "An exploration of SOUND",
-        commentIds: [203,199,50]
+        commentIds: [203,199,50],
+        liked: false
       },
       201: {
         songId: 201,
         title: "Blastoff",
         userId: 3,
-        description: "Pop/Punk expressionism"
+        description: "Pop/Punk expressionism",
+        liked: true
       },
       304: {
         songId: 304,
         title: "Hit the Paneling",
         userId: 2,
-        description: "Metallica office karaoke"
+        description: "Metallica office karaoke",
+        liked: true
       },
     }
     comments: {
@@ -96,11 +99,10 @@
     id: 1,
     username: "bnana",
     img_url: "https://pbs.twimg.com/profile_images/3774080612/7d840b52d729e4621f958a0d1880fa02.jpeg",
-    likeIds: [44, 405, 3],
     followIds: [3, 10, 88],
     playlistIds: [10,26],
     repostIds: [10],
-    recentlyPlayed: []
+    recentlyPlayedIds: []
   }
 }
 ```
