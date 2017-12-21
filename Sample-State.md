@@ -5,20 +5,20 @@
       200: {
         songId: 200,
         title: "Beauty in sound",
-        artistId: 1,
+        userId: 1,
         description: "An exploration of SOUND",
         commentIds: [203,199,50]
       },
       201: {
         songId: 201,
         title: "Blastoff",
-        artistId: 1,
+        userId: 3,
         description: "Pop/Punk expressionism"
       },
       304: {
         songId: 304,
         title: "Hit the Paneling",
-        artistId: 1,
+        userId: 2,
         description: "Metallica office karaoke"
       },
     }
@@ -28,21 +28,24 @@
         userId: 1,
         songId: 404,
         body: "Tge gretest",
-        postDate: "Just now"
+        postDate: "Just now",
+        trackTime: 200043
       },
       199: {
         commentId: 199,
         userId: 2,
         songId: 404,
         body: "too slow",
-        postDate: "8:40 AM"
+        postDate: "8:40 AM",
+        trackTime: 1532
       },
       50: {
         commentId: 50,
         userId: 3,
         songId: 404,
         body: "I couldn't hear anything",
-        postDate: "1 year ago
+        postDate: "1 year ago,
+        trackTime: 180489
       },
     },
     replies: {
@@ -57,17 +60,17 @@
     users: {
       1: {
         id: 1,
-        username: bnana,
+        username: "bnana",
         img_url: "https://pbs.twimg.com/profile_images/3774080612/7d840b52d729e4621f958a0d1880fa02.jpeg"
       },
       2: {
         id: 2,
-        username: apill,
+        username: "apill",
         img_url: "https://pbs.twimg.com/profile_images/3026146368/768cb5d51f7759e5439ed9a858ce1ae4_400x400.jpeg"
       },
       3: {
         id: 3,
-        username: mayngo,
+        username: "mayngo",
         img_url: "http://phenomena.nationalgeographic.com/files/2014/01/Three-toed-sloth-660x364.jpg"
       }
     }
@@ -77,13 +80,13 @@
     currentSong: 0,
     audioData: BeautyInSound.mp4,
     order: [1, 2, 0],
-    shuffle: true/false,
-    looping: true/false,
+    shuffle: true,
+    looping: false,
     volume: 100
   }
   ui: {
-    loading: true/false,
-    paused: true/false
+    loading: false,
+    paused: true
   },
   errors: {
     login: ["Username or password is incorrect"],
