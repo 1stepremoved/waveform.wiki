@@ -9,17 +9,20 @@
 ### Navbar
 * `Navbar`
   *  Components
-    * `SessionControlsContainer` and `SessionControls`
-      * State: `session`
-    * `SearchbarContainer` and `Searchbar`
-      * State: `songs`, `artists`, `albums`
+    * `SessionControlsContainer`
+      * SessionControls`
+        * State: `session`
+    * `SearchbarContainer`
+      * Searchbar`
+        * State: `songs`, `artists`, `albums`
 ***
 
 ### MusicPlayer
 * `MusicPlayer`
   * Components
-    * `MusicPlayerContainer` and `MusicPlayer`
-      * State: `playlist`
+    * `MusicPlayerContainer`
+      * `MusicPlayer`
+        * State: `playlist`
 ***
 ## Main
 ### Session
