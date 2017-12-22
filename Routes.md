@@ -1,4 +1,4 @@
-Frontend Routes
+## Frontend Routes
 
 * `/sign_in`
 * `/logout`
@@ -18,37 +18,38 @@ Frontend Routes
 
 ***
 
-API Endpoints
-## `users`
+## API Endpoints
+
+### `users`
 * `GET /api/users` - returns users based on params passed in
 * `POST /api/users` - signs up a user
 * `GET /api/users/:id` - returns a user
 * `PATCH /api/users/:id` - edits user information
 * `DELETE /api/users/:id` - removes user account
 
-## `tracks`
+### `tracks`
 * `GET /api/tracks` - returns tracks based on params passed in
 * `POST /api/track` - uploads a song
 * `GET /api/track/:id` - returns a track
 * `PATCH /api/track/:id` - edits track information
 * `DELETE /api/track/:id` - removes track
 
-## `playlists`
+### `playlists`
 * `GET /api/playlist` - returns playlists based on params passed in
 * `POST /api/playlist` - registers a new playlist
 * `GET /api/playlist/:id` - returns a playlist
 * `PATCH /api/playlist/:id` - edits track information
 * `DELETE /api/playlist/:id` - removes playlist 
 
-## `reposts `
+### `reposts `
 * `GET /api/users/:user_id/repost/` - returns the reposts of a particular user
 
-## `likes`
+### `likes`
 * `POST /api/tracks/:id/likes` - likes a track
 * `DELETE /api/tracks/:id/likes` - unlikes a track
 * `POST /api/playlist/:id/likes` - likes a playlist
 * `DELETE /api/playlist/:id/likes` - unlikes a playlist
 
-## `follows`
+### `follows`
 * `POST /api/user/:id/follow` - follows a user
 * `DELETE /api/user/:id/follow` - unfollows a user
