@@ -10,10 +10,10 @@
 * `Navbar`
   *  Components
     * `SessionControlsContainer`
-      * SessionControls`
+      * `SessionControls`
         * State: `session`
     * `SearchbarContainer`
-      * Searchbar`
+      * `Searchbar`
         * State: `songs`, `artists`, `albums`
 ***
 
