@@ -1,4 +1,4 @@
-## Functional Component Hierarchy
+# Functional Component Hierarchy
 * `App`
   * `Navbar`
     * `SearchBar`
