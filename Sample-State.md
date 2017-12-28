@@ -81,7 +81,7 @@
       }
     }
   }
-  currentPlaylist: {
+  queue: {
     songIds: [200, 201, 304],
     currentSong: 0,
     audioData: BeautyInSound.mp4,
