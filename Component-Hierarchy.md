@@ -14,13 +14,17 @@
   * `SearchbarContainer`
     * `Searchbar`
       * State: `songs`, `artists`, `albums`
+  * `UserNav`
 ***
 
 ### MusicPlayer
 * Components
-  * `MusicPlayerContainer`
-    * `MusicPlayer`
-      * State: `currentPlaylist`
+  * `MusicControlsContainer`
+    * `MusicControls`
+      * State: 'queue'
+  * `QueueContainer`
+    * `Queue`
+      * State: `queue`
 ***
 ## Main
 ### Session
