@@ -19,7 +19,7 @@ Waveform is a platform that allows users to post, comment, and create playlists 
 * Users can leave comments on tracks at a specific timestamp
 * Adequate styling, smooth navigation, and enough seeds to provide demonstration
 
-**7. User pages **
+**7. User pages**
 * Displays tracks, playlists, and reposts associated with each user
 * Has a follow button that allows one user to follow another
 * Adequate styling, smooth navigation, and enough seeds to provide demonstration
