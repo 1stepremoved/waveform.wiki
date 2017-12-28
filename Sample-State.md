@@ -30,6 +30,7 @@
         commentId: 203,
         userId: 1,
         songId: 404,
+        parentCommentId: null,
         body: "Tge gretest",
         postDate: Thu Dec 21 2017 13:41:23 GMT-0500 (EST),
         trackTime: 200043
@@ -38,6 +39,7 @@
         commentId: 199,
         userId: 2,
         songId: 404,
+        parentCommentId: null,
         body: "too slow",
         postDate: Thu Dec 21 2017 8:23:17 GMT-0500 (EST),
         trackTime: 1532
@@ -46,16 +48,19 @@
         commentId: 50,
         userId: 3,
         songId: 404,
+        parentCommentId: null,
         body: "I couldn't hear anything",
         postDate: Fri Mar 2016 20:01:02 GMT-0500 (EST),
         trackTime: 180489
       },
       100: {
         commentId: 100,
-        parentCommentId: 199,
         userId: 1,
+        songId: 404,
+        parentCommentId: 199,
         body: "you simply don't know what you are talking about",
-        postDate: Thu Dec 21 2017 14:01:57 GMT-0500 (EST)
+        postDate: Thu Dec 21 2017 14:01:57 GMT-0500 (EST),
+        trackTime: null
       }
     },
     users: {
