@@ -17,11 +17,10 @@
 ***
 
 ### MusicPlayer
-* `MusicPlayer`
-  * Components
-    * `MusicPlayerContainer`
-      * `MusicPlayer`
-        * State: `playlist`
+* Components
+  * `MusicPlayerContainer`
+    * `MusicPlayer`
+      * State: `playlist`
 ***
 ## Main
 ### Session
