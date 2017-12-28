@@ -26,6 +26,9 @@
 | `playlist_ord`   | integer    |                          |
 | `created_at`     | datetime   |not null                  |
 | `updated_at`     | datetime   |not null                  | 
+* `user_id` references `users`
+* `playlist_id` references `playlists`
+* Index on `[:playlist_id, :playlist_ord], unique: true`
 
 ***
 
@@ -40,22 +43,28 @@
 | `user_id`        | integer    |not null, indexed         |
 | `created_at`     | datetime   |not null                  |
 | `updated_at`     | datetime   |not null                  |
+* `user_id` references `users`
  
 ***
 
 ## `comments`
 
-| column name      | data type  | details                  |
-| -----------------|------------|--------------------------|
-| `id `            | integer    |not null, primary key     |
-| `body`           | text       |not null                  |
-| `user_id`        | integer    |not null, indexed         |
-| `timestamp`      | integer    |                          |
-| `track_id`       | integer    |indexed                   |
-| `playlist_id`    | integer    |indexed                   |
-| `parent_comment` | integer    |indexed                   |
-| `created_at`     | datetime   |not null                  |
-| `updated_at`     | datetime   |not null                  |
+| column name        | data type  | details                  |
+| -------------------|------------|--------------------------|
+| `id `              | integer    |not null, primary key     |
+| `body`             | text       |not null                  |
+| `user_id`          | integer    |not null, indexed         |
+| `timestamp`        | integer    |                          |
+| `track_id`         | integer    |indexed                   |
+| `playlist_id`      | integer    |indexed                   |
+| `parent_comment_id`| integer    |indexed                   |
+| `created_at`       | datetime   |not null                  |
+| `updated_at`       | datetime   |not null                  |
+* `user_id` references `users`
+* `track_id` references `tracks`
+* `playlist_id` references `playlists`
+* `parent_comment_id` references `comments`
+* Constraint so that only one of `track_id` and `playlist_id` is not null
  
 ***
 
@@ -68,6 +77,7 @@
 | `followee_id`    | integer    |not null, indexed         |
 | `created_at`     | datetime   |not null                  |
 | `updated_at`     | datetime   |not null                  |
+* `follower_id` and `followee_id` references `users`
  
 ***
 
@@ -81,6 +91,10 @@
 | `playlist_id`    | integer    |indexed                   |
 | `created_at`     | datetime   |not null                  |
 | `updated_at`     | datetime   |not null                  |
+* `user_id` references `users`
+* `track_id` references `tracks`
+* `playlist_id` references `playlists`
+* Constraint so that only one of `track_id` and `playlist_id` is not null
  
 ***
 
@@ -94,3 +108,7 @@
 | `playlist_id`    | integer    |indexed                   |
 | `created_at`     | datetime   |not null                  |
 | `updated_at`     | datetime   |not null                  |
+* `user_id` references `users`
+* `track_id` references `tracks`
+* `playlist_id` references `playlists`
+* Constraint so that only one of `track_id` and `playlist_id` is not null
