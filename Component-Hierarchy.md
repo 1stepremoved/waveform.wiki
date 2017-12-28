@@ -7,14 +7,13 @@
 
 ***
 ### Navbar
-* `Navbar`
-  *  Components
-    * `SessionControlsContainer`
-      * `SessionControls`
-        * State: `session`
-    * `SearchbarContainer`
-      * `Searchbar`
-        * State: `songs`, `artists`, `albums`
+*  Components
+  * `SessionControlsContainer`
+    * `SessionControls`
+      * State: `session`
+  * `SearchbarContainer`
+    * `Searchbar`
+      * State: `songs`, `artists`, `albums`
 ***
 
 ### MusicPlayer
