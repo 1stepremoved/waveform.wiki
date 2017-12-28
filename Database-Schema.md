@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 
 | column name      | data type | details                  |
 | -----------------|-----------|--------------------------|
@@ -10,4 +10,30 @@
 | `session token`  | string    |not null, indexed, unique |
 | `created at`     | datetime  |not null                  |
 | `updated at`     | datetime  |not null                  | 
+
+
+## `tracks`
+
+| column name      | data type | details                  |
+| -----------------|-----------|--------------------------|
+| `id `            | integer   |not null, primary key     |
+| `title`          | string    |not null, indexed         |
+| `description`    | string    |                          |
+| `user_id`        | integer   |not null, indexed         |
+| `playlist_id`    | integer   |indexed                   |
+| `playlist_ord`   | integer   |                          |
+| `created at`     | datetime  |not null                  |
+| `updated at`     | datetime  |not null                  | 
+
+## `playlists`
+
+| column name      | data type | details                  |
+| -----------------|-----------|--------------------------|
+| `id `            | integer   |not null, primary key     |
+| `title`          | string    |not null, indexed         |
+| `description`    | string    |                          |
+| `image_url`      | string    |not null                  |
+| `user_id`        | integer   |not null, indexed         |
+| `created at`     | datetime  |not null                  |
+| `updated at`     | datetime  |not null                  |
  
