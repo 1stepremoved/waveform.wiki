@@ -26,6 +26,7 @@
 ***
 ## Main
 ### Session
-* `SessionFormContainer` and `SessionForm`
-  * Route: `/#/login` and `/#/signup`
-  * State: `errors.login`
+* `SessionFormContainer`
+  *SessionForm`
+   * Route: `/#/login` and `/#/signup`
+   * State: `errors.login`
