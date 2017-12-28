@@ -20,7 +20,7 @@
 * Components
   * `MusicPlayerContainer`
     * `MusicPlayer`
-      * State: `playlist`
+      * State: `currentPlaylist`
 ***
 ## Main
 ### Session
