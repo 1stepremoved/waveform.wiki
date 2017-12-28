@@ -32,3 +32,23 @@
   * SessionForm`
     * Route: `/#/login` and `/#/signup`
     * State: `errors.login`
+
+### Stream
+* `TrackIndexContainer`
+  * TrackIndex`
+    * State: `tracks`, `users`
+    * `TrackIndexItemContainer`
+      * `TrackIndexItem`
+      * State: `tracks`, `users`
+
+### User Show Page
+* `UserProfile`
+  * State: `users`
+* `UserShowIndex`
+  * State: `tracks`, `users`
+  * `TrackContainer`
+    * `Track`
+    * State: `tracks`, `users`
+  * `PlaylistContainer`
+    * `Playlist`
+    * State: `playlists`, `users`
