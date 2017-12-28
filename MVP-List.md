@@ -6,4 +6,5 @@ Waveform is a platform that allows users to post, comment, and create playlists 
 
 **3. Hosting on Heroku**
 
-**4. Tracks**
+**4. Tracks CRUD**
+* Users can upload tracks, edit their information, and delete them from their profile
