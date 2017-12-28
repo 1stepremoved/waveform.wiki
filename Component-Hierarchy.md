@@ -45,24 +45,37 @@
 * `UserProfileContainer`
   * `UserProfile`
     * State: `users`
-* `UserShowIndex`
-  * State: `tracks`, `users`
-  * `TrackContainer`
-    * `TrackItem`
+* `UserShowIndexContainer`
+  * `UserShowIndex`
     * State: `tracks`, `users`
-  * `PlaylistContainer`
-    * `PlaylistItem`
-    * State: `playlists`, `users`
+    * `TrackContainer`
+      * `TrackItem`
+      * State: `tracks`, `users`, `comments`
+    * `PlaylistContainer`
+      * `PlaylistItem`
+      * State: `playlists`, `users`
 
 ### Search Page
 * `ResultsIndexContainer`
-  * State: `tracks`, `users`
-  * `TrackContainer`
-    * `TrackItem`
+  * `ResultsIndex`
     * State: `tracks`, `users`
-  * `PlaylistContainer`
-    * `PlaylistItem`
-    * State: `playlists`, `users`
-  * `UserContainer`
-    * `UserItem`
-    * State: `users`
+    * `TrackContainer`
+      * `TrackItem`
+      * State: `tracks`, `users`, `comments`
+    * `PlaylistContainer`
+      * `PlaylistItem`
+      * State: `playlists`, `users`
+    * `UserContainer`
+      * `UserItem`
+      * State: `users`
+
+### Track Show Page
+* `TrackShowContainer`
+  * `TrackShow`
+    * State: `tracks`, `users`, `playlists`
+* `CommentsIndexContainer`
+  * `CommentsIndex`
+    * State: `comments`, `tracks`, `users`
+    * `CommentItemContainer`
+      * `CommentItem`
+      * State: `comments`, `tracks`, `users`
