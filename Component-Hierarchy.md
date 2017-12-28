@@ -55,9 +55,7 @@
     * State: `playlists`, `users`
 
 ### Search Page
-* `UserProfile`
-  * State: `users`
-* `UserShowIndex`
+* `ResultsIndexContainer`
   * State: `tracks`, `users`
   * `TrackContainer`
     * `Track`
@@ -65,3 +63,6 @@
   * `PlaylistContainer`
     * `Playlist`
     * State: `playlists`, `users`
+  * `UserContainer`
+    * `User`
+    * State: `users`
