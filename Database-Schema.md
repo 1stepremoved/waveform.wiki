@@ -6,7 +6,7 @@
 | `username`       | string    |not null, indexed, unique |
 | `email`          | string    |not null, indexed, unique |
 | `image_url`      | string    |not null                  |
-| `password digest`| string    |not null, indexed, unique |
+| `password digest`| string    |not null                  |
 | `session token`  | string    |not null, indexed, unique |
 | `created at`     | datetime  |not null                  |
 | `updated at`     | datetime  |not null                  | 
