@@ -8,3 +8,11 @@ Waveform is a platform that allows users to post, comment, and create playlists 
 
 **4. Tracks CRUD**
 * Users can upload tracks, edit their information, and delete them from their profile
+
+**5. Continuous play and progress-bar**
+* Track progress-bar will be displayed at the bottom of the page at all time
+* Navigating to most pages will not interrupt playback
+
+**6. Comments**
+* Users can leave comments on tracks at particular timestamps
+
