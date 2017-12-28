@@ -20,12 +20,14 @@
 | `id `            | integer    |not null, primary key     |
 | `mp4_data `      | bit varying|not null, primary key     |
 | `title`          | string     |not null, indexed         |
-| `description`    | string     |                          |
+| `description`    | text       |                          |
 | `user_id`        | integer    |not null, indexed         |
 | `playlist_id`    | integer    |indexed                   |
 | `playlist_ord`   | integer    |                          |
 | `created_at`     | datetime   |not null                  |
 | `updated_at`     | datetime   |not null                  | 
+
+***
 
 ## `playlists`
 
@@ -33,9 +35,62 @@
 | -----------------|------------|--------------------------|
 | `id `            | integer    |not null, primary key     |
 | `title`          | string     |not null, indexed         |
-| `description`    | string     |                          |
+| `description`    | text       |                          |
 | `image_url`      | string     |not null                  |
 | `user_id`        | integer    |not null, indexed         |
 | `created_at`     | datetime   |not null                  |
 | `updated_at`     | datetime   |not null                  |
  
+***
+
+## `comments`
+
+| column name      | data type  | details                  |
+| -----------------|------------|--------------------------|
+| `id `            | integer    |not null, primary key     |
+| `body`           | text       |not null                  |
+| `user_id`        | integer    |not null, indexed         |
+| `timestamp`      | integer    |                          |
+| `track_id`       | integer    |indexed                   |
+| `playlist_id`    | integer    |indexed                   |
+| `parent_comment` | integer    |indexed                   |
+| `created_at`     | datetime   |not null                  |
+| `updated_at`     | datetime   |not null                  |
+ 
+***
+
+## `follows`
+
+| column name      | data type  | details                  |
+| -----------------|------------|--------------------------|
+| `id `            | integer    |not null, primary key     |
+| `follower_id`    | integer    |not null, indexed         |
+| `followee_id`    | integer    |not null, indexed         |
+| `created_at`     | datetime   |not null                  |
+| `updated_at`     | datetime   |not null                  |
+ 
+***
+
+## `likes`
+
+| column name      | data type  | details                  |
+| -----------------|------------|--------------------------|
+| `id `            | integer    |not null, primary key     |
+| `user_id`        | integer    |not null, indexed         |
+| `track_id`       | integer    |indexed                   |
+| `playlist_id`    | integer    |indexed                   |
+| `created_at`     | datetime   |not null                  |
+| `updated_at`     | datetime   |not null                  |
+ 
+***
+
+## `reposts`
+
+| column name      | data type  | details                  |
+| -----------------|------------|--------------------------|
+| `id `            | integer    |not null, primary key     |
+| `user_id`        | integer    |not null, indexed         |
+| `track_id`       | integer    |indexed                   |
+| `playlist_id`    | integer    |indexed                   |
+| `created_at`     | datetime   |not null                  |
+| `updated_at`     | datetime   |not null                  |
