@@ -50,11 +50,9 @@
         postDate: Fri Mar 2016 20:01:02 GMT-0500 (EST),
         trackTime: 180489
       },
-    },
-    replies: {
-      1: {
-        replyId: 100,
-        commentId: 199,
+      100: {
+        commentId: 100,
+        parentCommentId: 199,
         userId: 1,
         body: "you simply don't know what you are talking about",
         postDate: Thu Dec 21 2017 14:01:57 GMT-0500 (EST)
