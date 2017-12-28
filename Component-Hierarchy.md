@@ -79,3 +79,14 @@
     * `CommentItemContainer`
       * `CommentItem`
       * State: `comments`, `tracks`, `users`
+
+### Playlist Show Page
+* `PlaylistShowContainer`
+  * `PlaylistShow`
+    * State: `playlists`, `tracks`, `users`
+* `PlaylistTracksIndexContainer`
+  * `PlaylistTracksIndex`
+    * State: `tracks`, `users`
+    * `PlaylistTrackContainer`
+      * `PlaylistTrack`
+      * State: `tracks`, `users`
