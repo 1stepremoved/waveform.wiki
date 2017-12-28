@@ -2,8 +2,8 @@
 * `App`
   * `Navbar`
     * `SearchBar`
-  * `MusicPlayer`
   * `Main`
+  * `MusicPlayer`
 
 ***
 ### Navbar
