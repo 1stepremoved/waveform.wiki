@@ -42,6 +42,19 @@
       * State: `tracks`, `users`
 
 ### User Show Page
+* `UserProfileContainer`
+  * `UserProfile`
+    * State: `users`
+* `UserShowIndex`
+  * State: `tracks`, `users`
+  * `TrackContainer`
+    * `Track`
+    * State: `tracks`, `users`
+  * `PlaylistContainer`
+    * `Playlist`
+    * State: `playlists`, `users`
+
+### Search Page
 * `UserProfile`
   * State: `users`
 * `UserShowIndex`
