@@ -44,6 +44,7 @@
 | `created_at`     | datetime   |not null                  |
 | `updated_at`     | datetime   |not null                  |
 * `user_id` references `users`
+* Index on `[:user_id, :title_id], unique: true`
  
 ***
 
@@ -78,6 +79,7 @@
 | `created_at`     | datetime   |not null                  |
 | `updated_at`     | datetime   |not null                  |
 * `follower_id` and `followee_id` references `users`
+* Index on `[:follower_id, :followee_id], unique: true`
  
 ***
 
@@ -94,6 +96,8 @@
 * `user_id` references `users`
 * `track_id` references `tracks`
 * `playlist_id` references `playlists`
+* Index on `[:user_id, :track_id], unique: true`
+* Index on `[:user_id, :playlist_id], unique: true`
 * Constraint so that only one of `track_id` and `playlist_id` is not null
  
 ***
@@ -111,4 +115,6 @@
 * `user_id` references `users`
 * `track_id` references `tracks`
 * `playlist_id` references `playlists`
+* Index on `[:user_id, :track_id], unique: true`
+* Index on `[:user_id, :playlist_id], unique: true`
 * Constraint so that only one of `track_id` and `playlist_id` is not null
