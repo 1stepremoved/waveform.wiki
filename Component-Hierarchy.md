@@ -48,21 +48,21 @@
 * `UserShowIndex`
   * State: `tracks`, `users`
   * `TrackContainer`
-    * `Track`
+    * `TrackItem`
     * State: `tracks`, `users`
   * `PlaylistContainer`
-    * `Playlist`
+    * `PlaylistItem`
     * State: `playlists`, `users`
 
 ### Search Page
 * `ResultsIndexContainer`
   * State: `tracks`, `users`
   * `TrackContainer`
-    * `Track`
+    * `TrackItem`
     * State: `tracks`, `users`
   * `PlaylistContainer`
-    * `Playlist`
+    * `PlaylistItem`
     * State: `playlists`, `users`
   * `UserContainer`
-    * `User`
+    * `UserItem`
     * State: `users`
