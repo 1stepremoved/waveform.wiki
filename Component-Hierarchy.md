@@ -7,7 +7,7 @@
 
 ***
 ### Navbar
-*  Components
+* Components
   * `SessionControlsContainer`
     * `SessionControls`
       * State: `session`
